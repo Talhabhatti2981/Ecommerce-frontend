@@ -1,5 +1,6 @@
 node_modules
-branch_structure.json
-temp_auto_push.bat
-temp_interactive_push.bat
-config.bat
+
+# secrets and editor folders (restored)
+.env
+.env.local
+.vscode/*
